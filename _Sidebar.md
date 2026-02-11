@@ -4,6 +4,12 @@
 ## List Of Weapons
 * [Nailgun](https://github.com/Grub-Fortress/grub_fortress/wiki/Nailgun)
 * [RPG](https://github.com/Grub-Fortress/grub_fortress/wiki/RPG)
-* [RPG](https://github.com/Grub-Fortress/grub_fortress/wiki/RPG)
-* [RPG](https://github.com/Grub-Fortress/grub_fortress/wiki/RPG)
+* [Leadpipe](https://github.com/Grub-Fortress/grub_fortress/wiki/RPG)
+* [The Pipebomb Launcher](https://github.com/Grub-Fortress/grub_fortress/wiki/RPG)
+* [The Under Pressure](https://github.com/Grub-Fortress/grub_fortress/wiki/RPG)
+* [The Perforator](https://github.com/Grub-Fortress/grub_fortress/wiki/RPG)
+* [The Big Owen](https://github.com/Grub-Fortress/grub_fortress/wiki/RPG)
+* [Metal Backpack](https://github.com/Grub-Fortress/grub_fortress/wiki/RPG)
+* [Der Erwecker](https://github.com/Grub-Fortress/grub_fortress/wiki/RPG)
+* [The Quickplay](https://github.com/Grub-Fortress/grub_fortress/wiki/RPG)
 ## List of classes
